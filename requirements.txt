@@ -1,0 +1,4 @@
+streamlit==1.48.1
+langchain
+python-dotenv
+langchain-google-genai
